@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Entre el canto y el silencio — Santiago Mera. Los alabaos de Bojayá como práctica de memoria, duelo y resistencia." />
+  <title>Entre el canto y el silencio — Santiago Mera</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ─── PORTADA / UMBRAL ─────────────────────────────────────────── -->
+  <section id="portada" class="section section--portada" role="banner">
+    <!-- imagen: portada-rio.jpg — río del Chocó al amanecer, tonos oscuros, niebla -->
+    <div class="portada__fondo" aria-hidden="true">
+      <img src="assets/images/portada-rio.jpg" alt="" class="portada__imagen" />
+      <div class="portada__velo"></div>
+    </div>
+
+    <div class="portada__contenido">
+      <p class="portada__epigrafe" aria-label="Epígrafe de apertura">
+        Hay silencios que en internet<br />duran menos de un segundo.
+      </p>
+
+      <div class="portada__titulo-grupo">
+        <h1 class="portada__titulo">Entre el canto<br />y el silencio</h1>
+        <p class="portada__autor">Santiago Mera</p>
+      </div>
+
+      <button id="btn-entrar" class="portada__boton" aria-label="Entrar a la experiencia activando el sonido">
+        <span class="portada__boton-texto">Inicia aquí</span>
+        <span class="portada__boton-linea" aria-hidden="true"></span>
+      </button>
+
+      <p class="portada__nota-audio" id="nota-audio" aria-live="polite">
+        Esta experiencia sugiere el uso de audífonos y un momento de quietud.
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 2: LA ESPERA ──────────────────────────────────────── -->
+  <section id="la-espera" class="section section--espera" aria-label="La espera">
+    <!-- imagen: rio-niebla.jpg — río con neblina, atmósfera suspendida -->
+    <div class="section__fondo" aria-hidden="true">
+      <img src="assets/images/rio-niebla.jpg" alt="" class="section__imagen section__imagen--paralax" data-speed="0.3" />
+      <div class="section__velo section__velo--denso"></div>
+    </div>
+
+    <div class="espera__contenido contenido-central">
+      <div class="reveal-block" data-delay="0">
+        <p class="texto-grande">
+          Gran parte de la experiencia digital contemporánea<br class="br-desktop" />
+          parece construida para evitar la espera.
+        </p>
+      </div>
+      <div class="reveal-block" data-delay="600">
+        <p class="texto-mediano texto-mediano--cursiva">
+          Pero algunas memorias exigen lo contrario:<br class="br-desktop" />
+          detenerse, escuchar y permanecer.
+        </p>
+      </div>
+
+      <!-- Indicador de audio ambiente -->
+      <div class="audio-ambiente reveal-block" data-delay="1200" aria-label="Audio de ambiente disponible">
+        <button class="audio-ambiente__btn" data-audio="rio-ambiente" aria-label="Activar sonido de río">
+          <span class="audio-ambiente__icono" aria-hidden="true"></span>
+          <span class="audio-ambiente__texto">sonido de río</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 3: LO QUE NO SE CIERRA ──────────────────────────── -->
+  <section id="lo-que-no-se-cierra" class="section section--silencio" aria-label="Lo que no se cierra">
+    <!-- imagen: orilla-silencio.jpg — orilla vacía, agua quieta, ausencia -->
+    <div class="section__fondo" aria-hidden="true">
+      <img src="assets/images/orilla-silencio.jpg" alt="" class="section__imagen" />
+      <div class="section__velo section__velo--lateral"></div>
+    </div>
+
+    <div class="silencio__contenido contenido-central">
+      <div class="reveal-block" data-delay="0">
+        <p class="texto-grande texto-grande--izquierda">
+          Entre un canto y otro,<br />
+          aparentemente no ocurre nada.
+        </p>
+        <p class="texto-mediano">
+          Sin embargo, allí también permanece el duelo.
+        </p>
+      </div>
+
+      <!-- Pausa obligada -->
+      <div class="pausa-bloque reveal-block" data-delay="800" id="pausa-bloque">
+        <div class="pausa-instruccion" id="pausa-instruccion" aria-live="polite">
+          <span class="pausa-punto" aria-hidden="true"></span>
+          <p class="pausa-texto">permanece aquí un momento</p>
+        </div>
+        <div class="pausa-revelado" id="pausa-revelado" aria-hidden="true">
+          <p class="texto-mediano texto-mediano--cursiva">
+            Algunas formas de memoria no buscan<br class="br-desktop" />
+            representar el dolor.<br />
+            Buscan acompañarlo sin resolverlo.
+          </p>
+        </div>
+      </div>
+
+      <!-- Audio -->
+      <div class="audio-nota reveal-block" data-delay="400">
+        <button class="audio-ambiente__btn" data-audio="respiracion-pausa" aria-label="Escuchar pausa y respiración">
+          <span class="audio-ambiente__icono" aria-hidden="true"></span>
+          <span class="audio-ambiente__texto">respiración · pausa</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 4: MEMORIA CANTADA ──────────────────────────────── -->
+  <section id="memoria-cantada" class="section section--canto" aria-label="Memoria cantada">
+    <!-- imagen: comunidad-espaldas.jpg — personas de espaldas, silueta, escucha colectiva -->
+    <div class="section__fondo" aria-hidden="true">
+      <img src="assets/images/comunidad-espaldas.jpg" alt="Siluetas de personas reunidas, de espaldas, en gesto de escucha colectiva" class="section__imagen" />
+      <div class="section__velo section__velo--profundo"></div>
+    </div>
+
+    <div class="canto__contenido contenido-central">
+      <div class="reveal-block" data-delay="0">
+        <p class="texto-grande texto-grande--centrado">
+          Los alabaos de Bojayá
+        </p>
+        <p class="texto-mediano texto-mediano--centrado">
+          no clausuran el duelo ni traducen completamente<br class="br-desktop" />
+          la ausencia en información.<br />
+          La sostienen en el tiempo mediante el canto,<br class="br-desktop" />
+          la repetición, el silencio<br />
+          y la presencia compartida.
+        </p>
+      </div>
+
+      <!-- Reproductor minimalista alabao-fragmento-1 -->
+      <div class="reproductor reveal-block" data-delay="600" id="reproductor-1">
+        <audio id="audio-alabao-1" preload="none" aria-label="Fragmento de alabao">
+          <source src="assets/audio/alabao-fragmento-1.mp3" type="audio/mpeg" />
+          Tu navegador no soporta reproducción de audio.
+        </audio>
+        <div class="reproductor__control">
+          <button class="reproductor__btn" data-reproductor="reproductor-1" aria-label="Escuchar fragmento de alabao">
+            <span class="reproductor__icono-play" aria-hidden="true"></span>
+            <span class="reproductor__label">escuchar fragmento</span>
+          </button>
+          <div class="reproductor__barra-contenedor" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del audio">
+            <div class="reproductor__barra-fondo"></div>
+            <div class="reproductor__barra-progreso" id="progreso-1"></div>
+          </div>
+          <span class="reproductor__tiempo" id="tiempo-1" aria-live="off">—</span>
+        </div>
+        <p class="reproductor__nota">
+          Este fragmento se ofrece como aproximación.<br />
+          No reemplaza el ritual ni la presencia<br class="br-desktop" />
+          de quienes lo sostienen.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 4.5: ARCHIVO INCOMPLETO ─────────────────────────── -->
+  <section id="archivo-incompleto" class="section section--archivo" aria-label="Archivo incompleto">
+    <div class="section__fondo" aria-hidden="true">
+      <img src="assets/images/archivo-textura.jpg" alt="" class="section__imagen section__imagen--archivo-fondo" />
+      <div class="section__velo section__velo--casi-negro"></div>
+    </div>
+
+    <!-- Frase-eco izquierda en esta sección -->
+    <span class="frase-eco-seccion frase-eco-seccion--izquierda" aria-hidden="true">una memoria no es un archivo completo</span>
+
+    <div class="archivo__contenido contenido-central">
+      <div class="reveal-block" data-delay="0">
+        <p class="texto-grande texto-grande--izquierda">Archivo incompleto</p>
+      </div>
+
+      <div class="reveal-block" data-delay="300">
+        <p class="texto-mediano texto-mediano--cursiva">
+          "Todo archivo promete ordenar. Pero algunas memorias llegan en fragmentos:<br class="br-desktop" />
+          una orilla, una voz, un mapa, una ausencia."
+        </p>
+      </div>
+
+      <!-- Collage editorial -->
+      <div class="archivo__collage" role="region" aria-label="Fragmentos de archivo visual">
+
+        <!-- Marco principal -->
+        <div class="archivo__marco archivo__marco--principal reveal-block" data-delay="500">
+          <img src="assets/images/archivo-rio.jpg" alt="Río selvático del Chocó — agua quieta, luz baja" class="archivo__imagen" />
+        </div>
+
+        <!-- Galería de marcos menores -->
+        <div class="archivo__galeria-menor">
+          <div class="archivo__marco archivo__marco--menor reveal-block" data-delay="700">
+            <img src="assets/images/archivo-manos.jpg" alt="Detalle de manos, gesto de presencia" class="archivo__imagen" />
+          </div>
+          <div class="archivo__marco archivo__marco--menor archivo__marco--alto reveal-block" data-delay="900">
+            <img src="assets/images/archivo-mapa.jpg" alt="Mapa del río Atrato, territorio Bojayá" class="archivo__imagen" />
+          </div>
+          <div class="archivo__marco archivo__marco--menor reveal-block" data-delay="1100">
+            <img src="assets/images/archivo-iglesia.jpg" alt="Espacio vacío, lugar de memoria" class="archivo__imagen" />
+          </div>
+          <div class="archivo__marco archivo__marco--menor archivo__marco--textura reveal-block" data-delay="1300">
+            <img src="assets/images/archivo-textura.jpg" alt="" aria-hidden="true" class="archivo__imagen" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Video opcional — se muestra solo si el archivo existe -->
+      <div class="archivo__video-bloque reveal-block" data-delay="1500" id="archivo-video-bloque" hidden>
+<video id="video-alabao" controls playsinline preload="metadata"
+       class="archivo__video"
+       aria-label="Fragmento de canto o río">
+  <source src="assets/videos/archivo-alabao.mp4" type="video/mp4" />
+</video>
+      </div>
+
+      <div class="reveal-block" data-delay="1600">
+        <p class="texto-mediano texto-archivo-nota">
+          "Estas imágenes no buscan completar la historia.<br class="br-desktop" />
+          Funcionan como restos de una aproximación."
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 5: CONTRA EL CONTENIDO DISPONIBLE ───────────────── -->
+  <section id="contra-el-contenido" class="section section--contenido" aria-label="Contra el contenido disponible">
+    <!-- imagen: agua-textura.jpg — textura de agua, reflejos, superficie -->
+    <div class="section__fondo" aria-hidden="true">
+      <img src="assets/images/agua-textura.jpg" alt="" class="section__imagen section__imagen--textura" />
+      <div class="section__velo section__velo--oscuro"></div>
+    </div>
+
+    <div class="contenido__interior contenido-central">
+      <div class="reveal-block" data-delay="0">
+        <p class="texto-mediano">
+          En internet, casi todo puede volverse contenido:<br class="br-desktop" />
+          una imagen, una voz, una historia, una herida.
+        </p>
+        <p class="texto-mediano texto-mediano--cursiva">
+          El problema no es solo mostrar, sino organizar<br class="br-desktop" />
+          el dolor como algo accesible, fluido y consumible.
+        </p>
+      </div>
+
+      <!-- Palabras fragmentadas -->
+      <div class="palabras-fragmentadas reveal-block" data-delay="400" aria-label="Acciones de la gramática digital">
+        <span class="palabra-fragmento" data-index="0">abrir</span>
+        <span class="palabra-fragmento" data-index="1">reproducir</span>
+        <span class="palabra-fragmento" data-index="2">pausar</span>
+        <span class="palabra-fragmento" data-index="3">compartir</span>
+        <span class="palabra-fragmento" data-index="4">abandonar</span>
+      </div>
+
+      <div class="pregunta-central reveal-block" data-delay="1800">
+        <p class="texto-pregunta">
+          ¿Qué se pierde cuando una memoria viva<br class="br-desktop" />
+          entra en esa gramática?
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 6: LA INTERFAZ COMO UMBRAL ───────────────────────── -->
+  <section id="interfaz-umbral" class="section section--umbral" aria-label="La interfaz como umbral">
+    <!-- imagen: mapa-rio.jpg — mapa intervenido del río Atrato/Bojayá -->
+    <div class="section__fondo" aria-hidden="true">
+      <img src="assets/images/mapa-rio.jpg" alt="" class="section__imagen section__imagen--mapa" />
+      <div class="section__velo section__velo--mapa"></div>
+    </div>
+
+    <div class="umbral__contenido contenido-central">
+      <div class="reveal-block" data-delay="0">
+        <p class="texto-grande texto-grande--izquierda">
+          Una interfaz también piensa.
+        </p>
+        <p class="texto-mediano">
+          Ordena el tiempo, distribuye la atención,<br class="br-desktop" />
+          decide qué aparece primero<br />
+          y qué debe esperar.
+        </p>
+      </div>
+
+      <div class="reveal-block" data-delay="600">
+        <p class="texto-mediano texto-mediano--cursiva">
+          Por eso, esta página no busca funcionar<br class="br-desktop" />
+          como archivo abierto,<br />
+          sino como umbral.
+        </p>
+      </div>
+
+      <div class="escucha-nota reveal-block" data-delay="1000" aria-label="Nota sobre la escucha">
+        <p class="escucha-nota__texto">la escucha necesita tiempo</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 7: AUSENCIA / NO MIRAR DEMASIADO ────────────────── -->
+  <section id="ausencia" class="section section--ausencia" aria-label="Ausencia">
+    <!-- imagen: iglesia-ausencia.jpg — interior oscuro, espacio vacío, lugar de memoria -->
+    <div class="section__fondo" aria-hidden="true">
+      <img src="assets/images/iglesia-ausencia.jpg" alt="Espacio vacío, penumbra, lugar de memoria" class="section__imagen section__imagen--ausencia" />
+      <div class="section__velo section__velo--casi-negro"></div>
+    </div>
+
+    <div class="ausencia__contenido contenido-central">
+      <div class="reveal-block" data-delay="0">
+        <p class="texto-grande texto-grande--centrado texto-grande--leve">
+          Algunas formas de respeto también consisten<br class="br-desktop" />
+          en no mirar demasiado.
+        </p>
+      </div>
+
+      <div class="caja-texto reveal-block" data-delay="800">
+        <p class="caja-texto__interior">
+          No todo debe ser mostrado<br />para ser recordado.
+        </p>
+      </div>
+
+      <!-- Marco vacío -->
+      <div class="marco-vacio reveal-block" data-delay="1000" id="marco-vacio"
+           role="img" aria-label="Marco vacío. Esta imagen no se muestra. No todo debe ser visto para ser recordado.">
+        <div class="marco-vacio__interior">
+          <p class="marco-vacio__texto-1">Esta imagen no se muestra.</p>
+          <p class="marco-vacio__texto-2" id="marco-vacio-texto-2" aria-hidden="true">
+            No todo debe ser visto para ser recordado.
+          </p>
+        </div>
+        <p class="marco-vacio__nota" aria-hidden="true">la ausencia también es una decisión de montaje</p>
+      </div>
+
+      <!-- Audio opcional, no automático -->
+      <div class="audio-opcional reveal-block" data-delay="1200">
+        <p class="audio-opcional__etiqueta">segundo fragmento · opcional</p>
+        <div class="reproductor" id="reproductor-2">
+          <audio id="audio-alabao-2" preload="none" aria-label="Segundo fragmento de alabao">
+            <source src="assets/audio/alabao-fragmento-2.mp3" type="audio/mpeg" />
+          </audio>
+          <button class="reproductor__btn reproductor__btn--pequeno" data-reproductor="reproductor-2" aria-label="Escuchar segundo fragmento de alabao">
+            <span class="reproductor__icono-play" aria-hidden="true"></span>
+            <span class="reproductor__label">escuchar</span>
+          </button>
+          <div class="reproductor__barra-contenedor">
+            <div class="reproductor__barra-fondo"></div>
+            <div class="reproductor__barra-progreso" id="progreso-2"></div>
+          </div>
+          <span class="reproductor__tiempo" id="tiempo-2" aria-live="off">—</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 8: VOLVER ─────────────────────────────────────────── -->
+  <section id="volver" class="section section--volver" aria-label="Volver">
+    <!-- fondo: agua-textura.jpg — transición río -->
+    <div class="section__fondo" aria-hidden="true">
+      <img src="assets/images/agua-textura.jpg" alt="" class="section__imagen section__imagen--textura-volver" />
+      <div class="section__velo section__velo--rio"></div>
+    </div>
+
+    <div class="volver__contenido contenido-central">
+      <div class="reveal-block" data-delay="0">
+        <p class="texto-grande texto-grande--centrado">
+          El alabao vuelve.<br />
+          Insiste.<br />
+          Permanece.
+        </p>
+      </div>
+
+      <div class="reveal-block" data-delay="600">
+        <p class="texto-mediano texto-mediano--centrado">
+          No avanza para dejar atrás el dolor;<br class="br-desktop" />
+          vuelve sobre él para hacerlo<br />
+          habitable colectivamente.
+        </p>
+      </div>
+
+      <!-- Repetición poética -->
+      <div class="repeticion reveal-block" data-delay="1000" id="bloque-repeticion">
+        <p class="repeticion__texto" id="texto-repeticion" aria-live="polite">
+          <!-- el texto vuelve aquí por JS -->
+        </p>
+        <div class="repeticion__controles">
+          <button class="repeticion__btn" data-audio="alabao-fragmento-1" aria-label="Volver a escuchar primer fragmento">
+            <span>volver a escuchar</span>
+          </button>
+          <span class="repeticion__separador" aria-hidden="true">·</span>
+          <button class="repeticion__btn" data-audio="alabao-fragmento-2" aria-label="Escuchar segundo fragmento">
+            <span>otro fragmento</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECCIÓN 9: CIERRE ─────────────────────────────────────────── -->
+  <section id="cierre" class="section section--cierre" aria-label="Cierre">
+    <div class="cierre__contenido contenido-central">
+      <div class="reveal-block" data-delay="0">
+        <p class="texto-mediano texto-mediano--centrado texto-mediano--amplio">
+          Esta página no intenta poseer aquello que estudia.
+        </p>
+        <p class="texto-mediano texto-mediano--centrado texto-mediano--cursiva">
+          Su tarea es abrir un umbral de escucha:<br class="br-desktop" />
+          un lugar donde detenerse,<br />
+          aceptar la distancia<br class="br-desktop" />
+          y cuidar aquello que no nos pertenece.
+        </p>
+      </div>
+
+      <!-- Audio de cierre -->
+      <div class="cierre__audio reveal-block" data-delay="600">
+        <audio id="audio-cierre" preload="none">
+          <source src="assets/audio/cierre-silencio.mp3" type="audio/mpeg" />
+        </audio>
+        <button class="audio-ambiente__btn" id="btn-cierre-audio" aria-label="Escuchar el silencio final">
+          <span class="audio-ambiente__icono" aria-hidden="true"></span>
+          <span class="audio-ambiente__texto">escuchar el silencio</span>
+        </button>
+      </div>
+
+      <div class="cierre__firma reveal-block" data-delay="1000">
+        <p class="cierre__titulo-final">Entre el canto y el silencio</p>
+        <p class="cierre__autor-final">Santiago Mera</p>
+      </div>
+
+      <div class="cierre__volver reveal-block" data-delay="1400">
+        <button class="cierre__btn-volver" id="btn-volver-inicio" aria-label="Volver al inicio de la experiencia">
+          volver al inicio
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTROLADOR DE AUDIO GLOBAL (accesible, siempre visible) ── -->
+  <div id="control-audio-global" class="control-global" role="complementary" aria-label="Control de audio global" hidden>
+    <button id="btn-mute" class="control-global__btn" aria-label="Silenciar audio de fondo" aria-pressed="false">
+      <span class="control-global__icono" aria-hidden="true">◐</span>
+    </button>
+    <div class="control-global__volumen">
+      <label for="volumen-slider" class="sr-only">Volumen</label>
+      <input type="range" id="volumen-slider" class="control-global__slider" min="0" max="1" step="0.05" value="0.6" aria-label="Control de volumen" />
+    </div>
+  </div>
+
+  <!-- ─── NAVEGACIÓN TIPO RÍO ──────────────────────────────────────── -->
+  <nav class="indicador-nav" aria-label="Posición en la página" aria-hidden="true">
+    <div class="rio-linea" aria-hidden="true">
+      <div class="rio-linea__progreso" id="rio-progreso"></div>
+    </div>
+    <div class="indicador-punto activo" data-seccion="portada"           data-nombre="umbral"></div>
+    <div class="indicador-punto"        data-seccion="la-espera"          data-nombre="espera"></div>
+    <div class="indicador-punto"        data-seccion="lo-que-no-se-cierra" data-nombre="silencio"></div>
+    <div class="indicador-punto"        data-seccion="memoria-cantada"    data-nombre="canto"></div>
+    <div class="indicador-punto"        data-seccion="archivo-incompleto" data-nombre="archivo"></div>
+    <div class="indicador-punto"        data-seccion="contra-el-contenido" data-nombre="contenido"></div>
+    <div class="indicador-punto"        data-seccion="interfaz-umbral"    data-nombre="umbral"></div>
+    <div class="indicador-punto"        data-seccion="ausencia"           data-nombre="ausencia"></div>
+    <div class="indicador-punto"        data-seccion="volver"             data-nombre="volver"></div>
+    <div class="indicador-punto"        data-seccion="cierre"             data-nombre="cierre"></div>
+  </nav>
+
+  <!-- ─── FRASES ECO (márgenes) ────────────────────────────────────── -->
+  <div class="frases-eco-container" aria-hidden="true" id="frases-eco-container">
+    <span class="frase-eco frase-eco--izquierda" data-trigger="la-espera">la escucha necesita tiempo</span>
+    <span class="frase-eco frase-eco--derecha"   data-trigger="lo-que-no-se-cierra">no todo debe abrirse</span>
+    <span class="frase-eco frase-eco--izquierda" data-trigger="memoria-cantada">el silencio también sostiene</span>
+    <span class="frase-eco frase-eco--derecha"   data-trigger="archivo-incompleto">no mirar demasiado</span>
+    <span class="frase-eco frase-eco--izquierda" data-trigger="contra-el-contenido">una memoria no es un archivo completo</span>
+    <span class="frase-eco frase-eco--derecha"   data-trigger="interfaz-umbral">volver</span>
+    <span class="frase-eco frase-eco--izquierda" data-trigger="ausencia">permanecer</span>
+    <span class="frase-eco frase-eco--derecha"   data-trigger="volver">no todo silencio está vacío</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
